@@ -1,0 +1,52 @@
+body {
+background-image: url("images/cool-anime-blue-xr9o2pikqrndpufk.png");
+background-repeat: no-repeat; /* no tile effect */
+background-attachment: fixed; /* text scrolls over bg */
+background-position: center top;
+background-color: #069; /* hexidecimal blue */
+color: white; /* colors text */
+font-family: Georgia, times, serif; /* font stack defaults until the right
+* font is found */
+}
+a:link {
+color: rgba(255,255,255,1); /* rgb white and 100% opacity aka alpha */
+text-decoration: none;
+}
+a:hover {
+color: rgb(110, 169, 255);
+background-color: white;
+text-decoration: none;
+}
+
+main{
+    margin: 0 auto;
+    width: 70%;
+    height: 5550px;
+    background-image: url("images/jetreplace.png");
+    padding: 20px;
+    border: solid 3px rgba(128,129,1);
+    border-radius: 12px 24px;
+    color: rgb(88, 139, 212);
+    margin-top: 20px;
+}
+nav{
+    margin: 0 auto;
+    width: 80%;
+    height: 30px;
+    padding: 10px, 4px, 4px, 4px;
+    margin-bottom: 20px;
+    background-color: rgb(110, 169, 255);
+    border: dashed 1px rgba(255,255,255, 1);
+    border-radius: 12px 12px 0 0;
+    color:white;
+}
+.something img{
+    width: 400px;
+    height: 500px;
+}
+img{
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
